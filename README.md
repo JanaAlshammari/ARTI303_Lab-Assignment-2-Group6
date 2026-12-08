@@ -14,4 +14,4 @@ You will complete two short coding questions in one notebook, by filling in the 
 
 1. In the notebook: *Kernel -> Restart and Run All*, with no red errors.
 2. Push the notebook and `my_photo.jpg` to your GitHub repository.
-3. Fill in the submission document (team, GitHub link, one screenshot for each question) and upload it to Blackboard.
+3. Fill in the submission document (team, GitHub link, one screenshot for each question) and upload it to Blackboard. 
